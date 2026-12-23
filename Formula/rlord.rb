@@ -2,24 +2,24 @@
 class Rlord < Formula
   desc "Manage your AI coding agents with AI, in tmux"
   homepage "https://github.com/robot-lord/robot-overlord"
-  version "1.32.0"
+  version "1.33.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/robot-lord/robot-overlord/releases/download/v1.32.0/rlord-v1.32.0-aarch64-apple-darwin.tar.gz"
-      sha256 "0435fe0997242949bfec956ad7c909d59d00a1cc1d6f58ca3f2e7f5d641e2e1d"
+      url "https://github.com/robot-lord/robot-overlord/releases/download/v1.33.0/rlord-v1.33.0-aarch64-apple-darwin.tar.gz"
+      sha256 "0a115d9006c6ae8336d4b2759f1ffef1dd79da053ff1f009c43108fcbd0dca41"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/robot-lord/robot-overlord/releases/download/v1.32.0/rlord-v1.32.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "9b65be12c7653f15f78565baeba6803f7bf2e2a22a463fbe3ab6adea4f2bff8d"
+      url "https://github.com/robot-lord/robot-overlord/releases/download/v1.33.0/rlord-v1.33.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "416c56122062c922c9024c1461bb02de81bf613fdb86007db53c1fb9509e2469"
     end
     on_arm do
-      url "https://github.com/robot-lord/robot-overlord/releases/download/v1.32.0/rlord-v1.32.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "25e5665f492f226350620b088b522068c845058ea3fbfcbbe65e0e7b31d6ee53"
+      url "https://github.com/robot-lord/robot-overlord/releases/download/v1.33.0/rlord-v1.33.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "06c4e9908e7526fa0b26ede5216f0db1e8e8bd1b539b747037a57f7092ad7e08"
     end
   end
 
